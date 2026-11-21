@@ -1,0 +1,11 @@
+plugin: amazon.aws.aws_ec2
+regions:
+  - us-east-1
+endpoint_url: http://localhost:4566
+aws_access_key: test
+aws_secret_key: test
+keyed_groups:
+  - key: tags.Env
+    prefix: env
+compose:
+  ansible_host: private_ip_address
